@@ -1,37 +1,80 @@
-# Margin Native — Privacy Policy & Support
+# Margin Native Privacy Policy
 
-**Effective Date:** December 28, 2026
+Updated December 28, 2026.
 
-## Privacy Policy
+## Developer collection
 
-Margin Native is designed to keep your reading private and on-device.
+Margin Native has no app account, advertising SDK, analytics SDK, or developer-operated data collection endpoint in this build. The developer does not receive your reading content or usage metrics through the app. Before introducing developer collection, we will update these disclosures and obtain any required permission.
 
-- **Local Storage:** Imported books (PDF, EPUB, MOBI, `.marginbook`), reading positions, bookmarks, notes, vocabulary lookup history, and reading preferences are stored locally on your device.
-- **No Accounts or Tracking:** Margin Native does not require user accounts, does not collect usage analytics or diagnostics, and does not track you across apps or websites.
-- **Optional User-Configured AI Provider:** AI word/sentence explanations and batch book preparation are optional, and Margin Native does not bundle or prescribe any specific AI provider. Only when you enter your own HTTPS API endpoint, model ID, and API key (stored locally in your device Keychain) and explicitly trigger a request does the app send the selected word, sentence, and surrounding passage directly over HTTPS to your configured endpoint.
-- **Bundled Offline Dictionaries & Licenses:** Built-in dictionary data includes ECDICT (MIT License), WordNet 3.0 (Princeton University License), CMU Pronouncing Dictionary (BSD-style License), and optional Wiktionary data (CC BY-SA 4.0 / GFDL). Full license texts are available inside the app under **Reading Settings → Privacy & Licenses**.
+## Stored on your device
 
-## Support
+Imported books and dictionaries, reading positions, settings, saved words, notes, lookup history, and generated AI analyses are stored in the app’s local storage. Your API key is stored separately in the system Keychain and is not included in exported reading files. Device backups and files you place with a cloud file provider may be stored elsewhere under that service’s settings and policies.
 
-For questions, bug reports, or feedback about Margin Native, please open an issue at:
-[https://github.com/copyninjasicca/margin-native-privacy/issues](https://github.com/copyninjasicca/margin-native-privacy/issues)
+## AI services you configure
 
----
+New installations have no AI provider configured. Reading and offline dictionaries work without AI. After you configure a service and explicitly allow sharing, requested AI analysis sends the selected sentence or word, token positions, chapter heading and neighboring context as needed. Re-analysis can also send the previous AI result. Preparation sends sentences and selected words from the page range or book you choose and can continue in the background after you start it. The app does not automatically upload your whole library or saved notes for AI.
 
-# 隐私政策与技术支持
+## Destination and permission
 
-**生效日期：** 2026 年 12 月 28 日
+Model discovery, if you choose Fetch and confirm, sends API authentication and ordinary network information to the configured service, without reading content. Requests go directly over HTTPS to the API destination shown in AI settings, using your key for that service. The service receives the submitted content, authentication information, and ordinary network information such as your IP address. Content may contain personal information. The service’s own privacy, retention, training, and deletion practices apply; Margin Native does not promise that the service retains nothing or excludes training. Review that service’s policies before allowing sharing. Changing the connection requires permission again. Stop AI requests or remove the saved key in AI settings to block further requests; content already sent cannot be recalled.
 
-## 隐私政策
+## Export, sync and sharing
 
-Margin Native 致力于将您的阅读数据保留在本地设备。
+Export and Sync File are actions you choose. Reading files can contain the source document and generated analyses. Saved words and notes are included when you select the corresponding option. Sync runs when you press Sync Now; the file provider handles transfer between devices and may keep copies or versions. Anyone you share an exported file with can read its included content. API keys are not included.
 
-- **本地存储：** 导入的书籍（PDF、EPUB、MOBI、`.marginbook`）、阅读进度、书签、笔记、查词历史与阅读偏好均仅保存在您的设备本地。
-- **无账号与无追踪：** Margin Native 不要求注册或登录账号，不收集使用分析或诊断数据，不进行跨应用或跨网站追踪。
-- **可选自定义第三方 AI 接口：** AI 词句解析与批量预解析为可选功能，应用不内置也不指定任何特定 AI 服务商。仅当您在设置中自行填写 HTTPS 接口地址、模型 ID 与 API Key（存储于本机钥匙串）并主动发起请求时，应用才会通过 HTTPS 将所选词句及上下文直接发送至您指定的接口。
-- **内置离线词典与许可：** 内置词典包含 ECDICT（MIT 许可）、WordNet 3.0、CMUdict 及可选 Wiktionary（CC BY-SA 4.0 / GFDL）。完整许可文本可在应用内 **阅读设置 → 隐私与第三方许可** 查看。
+## Your controls and deletion
 
-## 技术支持
+Use Library to delete an imported book, the dictionary manager to remove imported dictionaries, and the notes actions to edit or delete notes. Vocabulary settings can pause recording and clear vocabulary history. AI settings can revoke sharing permission and remove the saved key. Book deletion does not clear all independent lookup history or AI cache files. Exported files, backups, file-provider versions, and content already received by an AI service must be managed separately. Contact your chosen AI service about its retained data. For app support or privacy questions, contact kevinwong19990101@gmail.com.
 
-如有使用问题、缺陷反馈或建议，请前往以下页面提交反馈：
-[https://github.com/copyninjasicca/margin-native-privacy/issues](https://github.com/copyninjasicca/margin-native-privacy/issues)
+# 隐私政策
+
+更新日期：2026 年 12 月 28 日。
+
+## 开发者收集
+
+此版本没有应用账户、广告或分析 SDK，也没有开发者数据收集接口。应用不会向开发者发送阅读内容或使用指标。如未来引入收集，会先更新说明并取得所需许可。
+
+## 本机存储
+
+导入的书籍和词典、阅读位置、设置、收藏、笔记、查词历史及 AI 解析保存在本机应用存储中。API key 单独保存在系统钥匙串，不随书包导出。设备备份或您交给云端文件提供方的文件，可能按对应服务的设置和政策另行保存。
+
+## 您配置的 AI 服务
+
+新安装不预设 AI 提供方，不使用 AI 也能阅读和离线查词。配置服务并明确允许分享后，按需解析会发送所选句子或单词、词位及所需的章节和相邻上下文；重新解析也可发送旧 AI 结果。预热会处理您选择的页范围或整书，启动后可能继续后台处理。应用不会为 AI 自动上传整个书库或收藏笔记。
+
+## 目的地与分享许可
+
+如果您选择「获取」并确认，模型列表查询仅向所配置服务发送 API 认证及常规网络信息，不发送阅读内容。解析请求使用您的 key，经 HTTPS 直接发送到 AI 设置所示的 API 目的地。服务会收到提交内容、认证信息及 IP 地址等常规网络信息，内容可能包含个人信息。服务自身的隐私、保留、训练及删除政策适用；Margin Native 不承诺服务零保留或不用于训练。允许分享前请查看该服务的政策。更改连接后需重新许可；在 AI 设置停止请求或删除 key，可阻止后续请求，但无法撤回已发出的内容。
+
+## 导出、同步与分享
+
+导出和同步由您主动选择。书包可以包含原文档及生成的解析；选择相应选项后还会包含收藏和笔记。点击 Sync Now 才执行同步，跨设备传输由文件提供方负责，可能保留副本或版本。获得导出文件的人可以读取其中内容；书包不含 API key。
+
+## 控制与删除
+
+可在书库删除导入书籍、在词典管理中移除词典，并编辑或删除笔记。词汇设置可暂停记录或清空词汇历史；AI 设置可撤销分享许可及删除 key。删除书籍不会清空所有独立查词历史或 AI 缓存。导出文件、备份、文件提供方版本及 AI 服务已接收的数据需分别管理。服务保留的数据请联系对应 AI 服务；应用支持或隐私问题请联系 kevinwong19990101@gmail.com。
+
+
+# Margin Native Support
+
+Contact: kevinwong19990101@gmail.com
+
+Margin Native reads imported PDF, EPUB and supported MOBI books, provides offline dictionaries, and optionally uses an AI service you configure. No AI service or API key is included for new installations.
+
+For AI, use Library → AI provider. Supply a compatible HTTPS Chat Completions or Messages API endpoint, model ID and your API key. Model discovery requires a separate confirmation and is available only if the service supports its models endpoint. Not every provider or model supports the required structured JSON output. Provider charges and policies apply. Review the destination and sharing disclosure before choosing Allow.
+
+For connection errors, check the endpoint, model ID, network and the service's account status. Reading, imported content and cached analyses remain usable without a connection. Do not email an API key or a private book. If reporting a bug, include the app version, device model and a short description; send only information you choose to share.
+
+Use AI provider settings to stop future requests or remove the saved key. Use Library to delete imported books, the dictionary manager for dictionaries, note actions for individual notes, and Vocabulary settings to pause or clear lookup history. Exported files, backups, cloud-file versions and data already sent to an AI service must be managed separately. Deleting a book does not erase all independent history or AI caches.
+
+# Margin Native 技术支持
+
+联系邮箱：kevinwong19990101@gmail.com
+
+Margin Native 支持导入 PDF、EPUB 及所支持的 MOBI 书籍，提供离线词典，并可选用您自行配置的 AI 服务。新安装不包含 AI 服务或 API key。
+
+使用 AI 时，请前往「书库 → AI 服务商」，填写兼容的 HTTPS Chat Completions 或 Messages API 地址、模型 ID 及 API key。「获取」模型列表需要单独确认，且要求服务支持对应的模型列表接口。并非所有服务或模型都支持本应用所需的结构化 JSON 输出；服务商可能收费，其政策适用。请先查看目的地和分享范围说明，再选择「允许」。
+
+连接出错时，请检查 API 地址、模型 ID、网络及服务商账户状态。无网络时仍可阅读、使用已导入内容及缓存解析。请勿通过邮件发送 API key 或私人书籍。报告问题时可提供应用版本、设备型号及简短复现步骤，仅发送您自愿分享的信息。
+
+可在 AI 服务商设置中停止后续请求或删除 key；在书库删除导入书籍，在词典管理中移除词典，通过笔记操作删除单条笔记，在词汇设置中暂停或清空查词历史。导出文件、备份、云端文件版本及已发送至 AI 服务的数据需分别管理。删除一本书不会清除所有独立历史或 AI 缓存。
