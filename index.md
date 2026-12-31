@@ -1,6 +1,6 @@
 # Margin Native Privacy Policy
 
-Updated December 28, 2026.
+Updated December 31, 2026.
 
 ## Developer collection
 
@@ -8,7 +8,7 @@ Margin Native has no app account, advertising SDK, analytics SDK, or developer-o
 
 ## Stored on your device
 
-Imported books and dictionaries, reading positions, settings, saved words, notes, lookup history, and generated AI analyses are stored in the app’s local storage. Your API key is stored separately in the system Keychain and is not included in exported reading files. Device backups and files you place with a cloud file provider may be stored elsewhere under that service’s settings and policies.
+Imported books and dictionaries, reading positions, settings, saved words, notes, lookup history, generated AI analyses, and local text-to-speech audio caches are stored in the app’s local storage. Bundled offline voice models (Kokoro-82M and Supertonic-3) synthesize speech completely on-device and never upload reading text. Your API key is stored separately in the system Keychain and is not included in exported reading files. Device backups and files you place with a cloud file provider may be stored elsewhere under that service’s settings and policies.
 
 ## AI services you configure
 
@@ -24,11 +24,11 @@ Export and Sync File are actions you choose. Reading files can contain the sourc
 
 ## Your controls and deletion
 
-Use Library to delete an imported book, the dictionary manager to remove imported dictionaries, and the notes actions to edit or delete notes. Vocabulary settings can pause recording and clear vocabulary history. AI settings can revoke sharing permission and remove the saved key. Book deletion does not clear all independent lookup history or AI cache files. Exported files, backups, file-provider versions, and content already received by an AI service must be managed separately. Contact your chosen AI service about its retained data. For app support or privacy questions, contact kevinwong19990101@gmail.com.
+Use Library to delete an imported book, the dictionary manager to remove imported dictionaries, and the notes actions to edit or delete notes. Vocabulary settings can pause recording, clear vocabulary history, and clear local TTS audio caches. AI settings can revoke sharing permission and remove the saved key. Book deletion does not clear all independent lookup history or AI cache files. Exported files, backups, file-provider versions, and content already received by an AI service must be managed separately. Contact your chosen AI service about its retained data. For app support or privacy questions, contact kevinwong19990101@gmail.com.
 
 # 隐私政策
 
-更新日期：2026 年 12 月 28 日。
+更新日期：2026 年 12 月 31 日。
 
 ## 开发者收集
 
@@ -36,7 +36,7 @@ Use Library to delete an imported book, the dictionary manager to remove importe
 
 ## 本机存储
 
-导入的书籍和词典、阅读位置、设置、收藏、笔记、查词历史及 AI 解析保存在本机应用存储中。API key 单独保存在系统钥匙串，不随书包导出。设备备份或您交给云端文件提供方的文件，可能按对应服务的设置和政策另行保存。
+导入的书籍和词典、阅读位置、设置、收藏、笔记、查词历史、AI 解析及本地朗读音频缓存保存在本机应用存储中。内置离线语音模型（Kokoro-82M 与 Supertonic-3）完全在本机合成语音，不会上传阅读正文。API key 单独保存在系统钥匙串，不随书包导出。设备备份或您交给云端文件提供方的文件，可能按对应服务的设置和政策另行保存。
 
 ## 您配置的 AI 服务
 
@@ -52,16 +52,16 @@ Use Library to delete an imported book, the dictionary manager to remove importe
 
 ## 控制与删除
 
-可在书库删除导入书籍、在词典管理中移除词典，并编辑或删除笔记。词汇设置可暂停记录或清空词汇历史；AI 设置可撤销分享许可及删除 key。删除书籍不会清空所有独立查词历史或 AI 缓存。导出文件、备份、文件提供方版本及 AI 服务已接收的数据需分别管理。服务保留的数据请联系对应 AI 服务；应用支持或隐私问题请联系 kevinwong19990101@gmail.com。
+可在书库删除导入书籍、在词典管理中移除词典，并编辑或删除笔记。朗读与词汇设置可暂停记录、清空词汇历史及清理本地朗读音频缓存；AI 设置可撤销分享许可及删除 key。删除书籍不会清空所有独立查词历史或 AI 缓存。导出文件、备份、文件提供方版本及 AI 服务已接收的数据需分别管理。服务保留的数据请联系对应 AI 服务；应用支持或隐私问题请联系 kevinwong19990101@gmail.com。
 
 
 # Margin Native Support
 
 Contact: kevinwong19990101@gmail.com
 
-Margin Native reads imported PDF, EPUB and supported MOBI books, provides offline dictionaries, and optionally uses an AI service you configure. No AI service or API key is included for new installations.
+Margin Native reads imported PDF, EPUB and supported MOBI books, provides offline dictionaries and bundled offline text-to-speech (Apple, Kokoro-82M, and Supertonic-3), and optionally uses an AI service you configure. No AI service or API key is included for new installations.
 
-For AI, use Library → AI provider. Supply a compatible HTTPS Chat Completions or Messages API endpoint, model ID and your API key. Model discovery requires a separate confirmation and is available only if the service supports its models endpoint. Not every provider or model supports the required structured JSON output. Provider charges and policies apply. Review the destination and sharing disclosure before choosing Allow.
+For AI, use Library → Settings → AI. Supply a compatible HTTPS Chat Completions or Messages API endpoint, model ID and your API key. Model discovery requires a separate confirmation and is available only if the service supports its models endpoint. Not every provider or model supports the required structured JSON output. Provider charges and policies apply. Review the destination and sharing disclosure before choosing Allow.
 
 For connection errors, check the endpoint, model ID, network and the service's account status. Reading, imported content and cached analyses remain usable without a connection. Do not email an API key or a private book. If reporting a bug, include the app version, device model and a short description; send only information you choose to share.
 
@@ -71,9 +71,9 @@ Use AI provider settings to stop future requests or remove the saved key. Use Li
 
 联系邮箱：kevinwong19990101@gmail.com
 
-Margin Native 支持导入 PDF、EPUB 及所支持的 MOBI 书籍，提供离线词典，并可选用您自行配置的 AI 服务。新安装不包含 AI 服务或 API key。
+Margin Native 支持导入 PDF、EPUB 及所支持的 MOBI 书籍，提供离线词典与内置离线朗读/听书（Apple、Kokoro-82M 与 Supertonic-3），并可选用您自行配置的 AI 服务。新安装不包含 AI 服务或 API key。
 
-使用 AI 时，请前往「书库 → AI 服务商」，填写兼容的 HTTPS Chat Completions 或 Messages API 地址、模型 ID 及 API key。「获取」模型列表需要单独确认，且要求服务支持对应的模型列表接口。并非所有服务或模型都支持本应用所需的结构化 JSON 输出；服务商可能收费，其政策适用。请先查看目的地和分享范围说明，再选择「允许」。
+使用 AI 时，请前往「书库 → 设置 → AI」，填写兼容的 HTTPS Chat Completions 或 Messages API 地址、模型 ID 及 API key。「获取」模型列表需要单独确认，且要求服务支持对应的模型列表接口。并非所有服务或模型都支持本应用所需的结构化 JSON 输出；服务商可能收费，其政策适用。请先查看目的地和分享范围说明，再选择「允许」。
 
 连接出错时，请检查 API 地址、模型 ID、网络及服务商账户状态。无网络时仍可阅读、使用已导入内容及缓存解析。请勿通过邮件发送 API key 或私人书籍。报告问题时可提供应用版本、设备型号及简短复现步骤，仅发送您自愿分享的信息。
 
